@@ -1,0 +1,75 @@
+<head>
+<h1><center><b>4-ET1 TIME TABLE </b></center></h1>
+</head>
+<body >
+<table width="100%" border="3" bcolor="black" bgcolor="white">
+<tr>
+<td align="center" bgcolor="yellow"><b>sr.no</b></td>
+<td align="center" bgcolor="yellow" colspan="2"><b>TIME</b></td>
+<td align="center" bgcolor="yellow" colspan="2"><b>MONDAY</b></td>
+<td align="center" bgcolor="yellow" colspan="2"><b>TUESDAY</b></td>
+<td align="center" bgcolor="yellow" colspan="2"><b>WEDNESDAY</b></td>
+<td align="center" bgcolor="yellow" colspan="2"><b>THURSDAY</b></td>
+<td align="center" bgcolor="yellow" colspan="2"><b>FRIDAY</b></td>
+</tr>
+<tr>
+</tr>
+<td align="center" rowspan="2"><b>1</b></td>
+<tr>
+<td align="center" bgcolor="lightgreen" colspan="2"><b>7:30 to 9:00</b></td>
+<td colspan="2" align="center" >DM<br>AK<br>MA201</td>
+<td align="center">A<br>MK<br>MSS<br>MA306A</td>
+<td align="center">B<br>EH<br>YJV<br>MA206</td>
+<td align="center" colspan="2" >MK<br>MSS<br>MA305</td>
+<td align="center" colspan="2">DM<br>AK<br>MA305</td>
+<td align="center">A<br>OSS<br>PMP<br>MA207</td>
+<td align="center">B<br>EH<br>YJV<br>MA306</td>
+</tr>
+<tr>
+<td align="center" rowspan="2"><b>2</b></td>
+<td align="center" bgcolor="lightgreen"colspan="2" ><b>9:00 to 10:30</b></td>
+<td align="center">A<br>EH<br>YJV<br>MA306</td>
+<td align="center">B<br>WDT<br>PJM<br>MB3010</td>
+<td align="center" colspan="2">MK<br>MSS<br>MA301</td>
+<td align="center">A<br>WDT<br>PJM<br>MB3010</td>
+<td align="center">B<br>MK<br>MSS<br>MA209</td>
+<td align="center" >A<br>EH<br>YJV<br>MA306</td>
+<td align="center" >B<br>OSS<br>PMP<br>MB205A</td>
+<td align="center" colspan="2" >EH<br>YJV<br>MA309</td>
+</tr>
+<tr></tr>
+<tr>
+<td align="center" ><b>3</b></td>
+<td align="center" colspan="2" bgcolor="lightgreen"><b>10:30 to 11:00</b></td>
+<td colspan="10" bgcolor="yellow"><center><b>BREAK</b></center></td>
+</tr>
+<tr>
+</tr>
+<tr><td align="center" ><b>4</b></td>
+<td align="center" bgcolor="lightgreen" colspan="2"><b>11:00 to 12:00</b></td>
+<td align="center" colspan="2">DM-AK-A-T (MA309)</td>
+<td align="center" colspan="2" rowspan="2" >EH-YJV (MA305)</td>
+<td align="center" colspan="2">WDT-PJM (MA305)</td>
+<td align="center" rowspan="2" colspan="2">OSS-PMP (MA305)</td>
+<td align="center" colspan="2">LIBRARY</td>
+</tr>
+<tr>
+<td align="center" ><b>5</b></td>
+<td align="center" bgcolor="lightgreen" ><b>12:00 to 12:30</b></td>
+<td align="center" bgcolor="lightgreen" ><b>12:00 to 1:00</b></td>
+<td align="center" colspan="2">WDT-PJM (MA309)</td>
+<td align="center" colspan="2" rowspan="2">OSS-PMP (MA309)</td>
+<td align="center" colspan="2">CPI-RDD (MB414)</td>
+</tr>
+<tr>
+<td align="center" ><b>6</b></td>
+<td align="center" bgcolor="lightgreen"><b>12:30 to 1:30</b></td>
+<td align="center" bgcolor="lightgreen"><b>1:00 to 1:30</b></td>
+<td align="center" colspan="2">LIBRARY</td>
+<td align="center" colspan="2">WDT-PJM (MA309)</td>
+<td align="center" colspan="2"> QLA-BK (PG3SHB)</td>
+<td align="center" colspan="2">DM-AK-B-T</td>
+</tr>
+</table>
+</body>
+</html>
